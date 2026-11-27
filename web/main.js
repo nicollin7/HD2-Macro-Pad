@@ -307,6 +307,65 @@ document.addEventListener('DOMContentLoaded', () => {
   overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
   document.getElementById('offline-retry').addEventListener('click', checkServer);
 
+  /* --- KEEP SCREEN AWAKE ---
+     Prevents the tablet/phone from going to sleep while the pad is open.
+     1) Screen Wake Lock API when available (needs HTTPS or localhost).
+     2) Otherwise (plain http://<LAN IP>:5000), play a tiny muted looping video,
+        which mobile browsers treat as "media playing" and keep the screen on.
+     Both need a user gesture, so it starts on the first tap. */
+  let wakeLock = null;
+  let wakeVideo = null;
+
+  async function requestWakeLock() {
+    if (!('wakeLock' in navigator)) return false;
+    try {
+      wakeLock = await navigator.wakeLock.request('screen');
+      wakeLock.addEventListener('release', () => { wakeLock = null; });
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function startVideoFallback() {
+    if (!wakeVideo) {
+      wakeVideo = document.createElement('video');
+      wakeVideo.setAttribute('playsinline', '');
+      wakeVideo.setAttribute('muted', '');
+      wakeVideo.muted = true;
+      wakeVideo.loop = true;
+      wakeVideo.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;bottom:0;left:0;';
+      for (const [src, type] of [['nosleep.webm', 'video/webm'], ['nosleep.mp4', 'video/mp4']]) {
+        const source = document.createElement('source');
+        source.src = src;
+        source.type = type;
+        wakeVideo.appendChild(source);
+      }
+      document.body.appendChild(wakeVideo);
+    }
+    wakeVideo.play().catch(() => {});
+  }
+
+  async function keepAwake() {
+    if (await requestWakeLock()) return;
+    startVideoFallback();
+  }
+
+  function onFirstGesture() {
+    document.removeEventListener('click', onFirstGesture);
+    document.removeEventListener('touchend', onFirstGesture);
+    keepAwake();
+  }
+  document.addEventListener('click', onFirstGesture);
+  document.addEventListener('touchend', onFirstGesture);
+
+  // The wake lock is released when the tab is hidden: re-acquire it on return.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible') return;
+    if (wakeLock === null && 'wakeLock' in navigator) requestWakeLock();
+    if (wakeVideo && wakeVideo.paused) wakeVideo.play().catch(() => {});
+  });
+
   // Inicializações
   loadSaved();
   applyLang();

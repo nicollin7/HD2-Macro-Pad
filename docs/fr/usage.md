@@ -38,6 +38,10 @@ Certains emplacements peuvent aussi être déclenchés depuis le clavier du PC :
 
 Touchez le bouton **✕** situé dans le coin supérieur droit de l'emplacement rempli.
 
+## Garder l'écran allumé
+
+Dès votre première touche, la page garde l'écran du téléphone ou de la tablette allumé tant qu'elle est ouverte (Screen Wake Lock si disponible, sinon une minuscule vidéo muette invisible). Si l'écran s'éteint quand même, augmentez le délai de mise en veille dans les réglages de l'appareil.
+
 ## Sauvegarde
 
 Le loadout est sauvegardé automatiquement dans le `localStorage` du navigateur, ce qui permet de le conserver d'une session à l'autre.

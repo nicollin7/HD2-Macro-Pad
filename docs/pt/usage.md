@@ -34,6 +34,10 @@ O servidor executará a sequência correspondente de teclas no PC.
 
 Toque no botão **✕** localizado no canto superior direito do slot preenchido.
 
+## Manter a tela ligada
+
+Após o primeiro toque, a página mantém a tela do celular ou tablet ligada enquanto estiver aberta (Screen Wake Lock quando disponível, senão um pequeno vídeo mudo invisível). Se a tela ainda apagar, aumente o tempo de suspensão nas configurações do dispositivo.
+
 ## Persistência
 
 O loadout é salvo automaticamente no `localStorage` do navegador, permitindo que a configuração seja mantida entre sessões.

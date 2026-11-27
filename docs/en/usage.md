@@ -38,6 +38,10 @@ Some slots can also be fired from the PC keyboard: **F9, F10, F11** for the firs
 
 Tap the **✕** button in the top-right corner of a filled slot.
 
+## Keeping the screen awake
+
+After your first tap, the page keeps the phone or tablet screen on while it is open (Screen Wake Lock when available, otherwise a tiny invisible muted video). If the screen still turns off, increase the screen timeout in the device settings.
+
 ## Persistence
 
 The loadout is saved automatically in the browser's `localStorage`, so your setup is kept between sessions.
