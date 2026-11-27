@@ -1,5 +1,7 @@
 # 🎯 Stratagems disponíveis
 
+🌐 [English](../en/stratagems.md) | [Français](../fr/stratagems.md) | **Português**
+
 Os Stratagems estão organizados pelas categorias utilizadas no projeto.
 
 ## 🦅 Eagle

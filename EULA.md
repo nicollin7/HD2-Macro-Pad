@@ -1,5 +1,7 @@
 # 📄 EULA
 
+🌐 [English](EULA.en.md) | [Français](EULA.fr.md) | **Português**
+
 # Contrato de Licença de Uso do Usuário Final
 
 **HD2 Stratagem Macro Pad**

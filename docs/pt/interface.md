@@ -1,5 +1,7 @@
 # 🖥️ Interface
 
+🌐 [English](../en/interface.md) | [Français](../fr/interface.md) | **Português**
+
 A interface é composta por três áreas principais:
 
 ![ ](https://i.ibb.co/RGDPDrts/Sem-T-tulo-1.png)

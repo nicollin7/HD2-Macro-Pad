@@ -1,0 +1,33 @@
+{
+  "gui": {
+    "title":          "HD2 Macro-Pad",
+    "address":        "ADRESSE DE CONNEXION : {ip}:5000",
+    "waiting":        "🟠 | En attente de connexion d'un appareil...",
+    "connected":      "🟢 | Appareil connecté : {ip}",
+    "log_title":      "📜 | JOURNAL DE TIRS",
+    "tray_open":      "Ouvrir",
+    "tray_quit":      "Quitter",
+    "key_label":      "Touche :",
+    "key_capture":    "Capturer"
+  },
+  "web": {
+    "tagline":        "★ Super Earth Tactical Command ★",
+    "loadout_label":  "Équipés — touchez pour utiliser",
+    "slot_empty":     "vide",
+    "search_placeholder": "🔍  Rechercher un stratagème...",
+    "modal_cancel":   "ANNULER",
+    "offline_title":  "Serveur hors ligne",
+    "offline_body":   "Impossible de se connecter au serveur.\nVérifiez que HD2-Macro-Pad est lancé sur votre PC et que vous êtes sur le même réseau.",
+    "offline_retry":  "Réessayer",
+    "section_eagle":      "🦅 Eagle",
+    "section_orbital":    "🛰️ Orbital",
+    "section_sentries":   "🤖 Tourelles",
+    "section_defense":    "🛡️ Défense & Mines",
+    "section_weapons":    "🔫 Armes lourdes",
+    "section_backpacks":  "🎒 Sacs à dos",
+    "section_exo":        "🦾 Exosquelettes & Véhicules",
+    "section_essentials": "🆘 Essentiels",
+    "section_mission":    "🎯 Mission",
+    "footer": "💖 Fait avec amour par <strong style=\"color:var(--hd-yellow);\">Vanderson Azevedo</strong> pour la Super-Terre !"
+  }
+}

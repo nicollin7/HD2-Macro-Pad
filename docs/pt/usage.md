@@ -1,5 +1,7 @@
 # 🎮 Como usar
 
+🌐 [English](../en/usage.md) | [Français](../fr/usage.md) | **Português**
+
 ## Montando seu loadout
 
 O painel possui **11 slots** de loadout:

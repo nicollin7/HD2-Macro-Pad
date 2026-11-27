@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
       } else {
         slot.classList.remove('filled');
         const lbl = document.createElement('span');
-        lbl.textContent = window._slotEmpty || 'vazio';
+        lbl.textContent = window._slotEmpty || 'empty';
         slot.appendChild(lbl);
       }
     });
@@ -230,7 +230,27 @@ document.addEventListener('DOMContentLoaded', () => {
         el.textContent = t.slot_empty;
       });
       window._slotEmpty = t.slot_empty;
+      _langLoaded = true;
     } catch {}
+  }
+
+  /* Offline screen fallback: when the server is unreachable, /lang cannot be
+     fetched, so pick the offline texts from the browser language instead. */
+  const OFFLINE_FALLBACK = {
+    en: { title: 'Server Offline', body: 'Could not connect to the server.\nMake sure HD2-Macro-Pad is running on your PC and you are on the same network.', retry: 'Try Again' },
+    fr: { title: 'Serveur hors ligne', body: 'Impossible de se connecter au serveur.\nVérifiez que HD2-Macro-Pad est lancé sur votre PC et que vous êtes sur le même réseau.', retry: 'Réessayer' },
+    pt: { title: 'Servidor Offline', body: 'Não foi possível conectar ao servidor.\nCertifique-se que o HD2-Macro-Pad está rodando no PC e que você está na mesma rede.', retry: 'Tentar Novamente' },
+    es: { title: 'Servidor sin conexión', body: 'No se pudo conectar al servidor.\nAsegúrate de que HD2-Macro-Pad se esté ejecutando en tu PC y de que estés en la misma red.', retry: 'Reintentar' },
+  };
+  let _langLoaded = false;
+  function applyOfflineFallback() {
+    if (_langLoaded) return;
+    const code = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    const f = OFFLINE_FALLBACK[code] || OFFLINE_FALLBACK.en;
+    const screen = document.getElementById('offline-screen');
+    screen.querySelector('h2').textContent = f.title;
+    screen.querySelector('p').innerHTML = f.body.replace('\n', '<br>');
+    document.getElementById('offline-retry').textContent = f.retry;
   }
 
   async function checkServer() {
@@ -238,7 +258,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const res = await fetch('/ping', { method: 'GET', cache: 'no-store' });
       if (!res.ok) throw new Error();
       document.getElementById('offline-screen').classList.remove('show');
+      if (!_langLoaded) applyLang();
     } catch {
+      applyOfflineFallback();
       document.getElementById('offline-screen').classList.add('show');
     }
   }

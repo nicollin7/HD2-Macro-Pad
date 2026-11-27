@@ -20,6 +20,7 @@ def detect_lang():
         lang_id = ctypes.windll.kernel32.GetUserDefaultUILanguage() & 0xFF
         if lang_id == 0x16: return "pt"
         if lang_id == 0x0A: return "es"
+        if lang_id == 0x0C: return "fr"
     except Exception:
         pass
     return "en"
@@ -352,7 +353,7 @@ if __name__ == "__main__":
         if "key_capture" in G2: capture_btn.configure(text=G2["key_capture"])
         popover.place_forget()
 
-    for code, flag in [("pt", "Português"), ("en", "English"), ("es", "Espanol")]:
+    for code, flag in [("pt", "Português"), ("en", "English"), ("es", "Español"), ("fr", "Français")]:
         btn = tk.Radiobutton(
             popover, text=flag, variable=lang_var, value=code,
             bg="#0d1117", fg="#c8c8a0", selectcolor="#0d1117",

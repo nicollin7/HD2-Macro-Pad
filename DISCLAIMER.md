@@ -1,5 +1,7 @@
 # ⚖️ Aviso Legal
 
+🌐 [English](DISCLAIMER.en.md) | [Français](DISCLAIMER.fr.md) | **Português**
+
 ## Projeto não oficial
 
 O **HD2 Stratagem Macro Pad** é um projeto fan-made e não oficial.

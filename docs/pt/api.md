@@ -1,5 +1,7 @@
 # 🔌 API
 
+🌐 [English](../en/api.md) | [Français](../fr/api.md) | **Português**
+
 O servidor Flask disponibiliza uma API HTTP local.
 
 ## `GET /`

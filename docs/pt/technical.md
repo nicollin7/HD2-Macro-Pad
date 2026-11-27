@@ -1,5 +1,7 @@
 # 🧩 Detalhes técnicos
 
+🌐 [English](../en/technical.md) | [Français](../fr/technical.md) | **Português**
+
 ## Arquitetura
 
 O projeto utiliza:

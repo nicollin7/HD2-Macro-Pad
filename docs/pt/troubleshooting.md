@@ -1,5 +1,7 @@
 # 🛠️ Solução de problemas
 
+🌐 [English](../en/troubleshooting.md) | [Français](../fr/troubleshooting.md) | **Português**
+
 ## O servidor fecha sozinho ao mover o mouse para o canto da tela
 
 Certifique-se de que:

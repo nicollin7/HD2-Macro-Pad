@@ -1,5 +1,7 @@
 # 🚀 Instalação
 
+🌐 [English](../en/installation.md) | [Français](../fr/installation.md) | **Português**
+
 ## Pré-requisitos
 
 - Python 3.8+

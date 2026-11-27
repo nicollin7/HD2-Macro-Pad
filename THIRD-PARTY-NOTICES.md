@@ -1,5 +1,7 @@
 # ©️ Third-Party Notices
 
+🌐 [English](THIRD-PARTY-NOTICES.en.md) | [Français](THIRD-PARTY-NOTICES.fr.md) | **Português**
+
 Este documento identifica conteúdo de terceiros utilizado pelo projeto.
 
 ## Helldivers 2

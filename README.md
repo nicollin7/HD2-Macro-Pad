@@ -1,65 +1,69 @@
 ![ ](https://systemartins.com.br/items_v2/assets/Gemini_Generated_Image_novy9hnovy9hnovy.jpg)
 # 🎮 HD2 Macro Pad
 
-Um painel web que permite utilizar o celular como um controle auxiliar para os **Stratagems de Helldivers 2**.
+🌐 **English** | [Français](README.fr.md) | [Português](README.pt.md)
 
-A ferramenta foi criada pensando principalmente em **acessibilidade**, para pessoas que possuem algum tipo de dificuldade motora, cognitiva ou outra limitação que torne mais difícil memorizar e executar rapidamente as sequências dos Stratagems.
+A web panel that lets you use your phone as an auxiliary controller for **Helldivers 2 Stratagems**.
 
-> A ideia não é facilitar o jogo, mas facilitar o acesso ao jogo.
+The tool was designed first and foremost for **accessibility**, for people with motor, cognitive or other impairments that make it harder to memorize and quickly input Stratagem sequences.
+
+> The goal is not to make the game easier, but to make the game easier to access.
 
 ![ ](https://i.ibb.co/RGDPDrts/Sem-T-tulo-1.png)
 
-## ✨ Recursos
+## ✨ Features
 
-- Controle de Stratagems pelo celular ou tablet
-- Loadout com 11 slots
-- Busca de Stratagems
-- Drag & Drop no desktop e mobile
-- Execução das sequências de teclas pelo PC
-- Persistência do loadout no navegador
-- Interface web acessível pela rede local
-- Disponível em 3 Idiomas (Portugues, Ingles e Espanhol)
+- Control Stratagems from your phone or tablet
+- Loadout with 11 slots
+- Stratagem search
+- Drag & Drop on desktop and mobile
+- Key sequences executed on the PC
+- Loadout saved in the browser
+- Web interface available on the local network
+- Available in 4 languages (Portuguese, English, Spanish and French)
 
-## ⚙️ Como funciona
+## ⚙️ How it works
 
-O servidor Flask roda no PC e disponibiliza uma interface web na rede local. O dispositivo (Celular ou Tablet) acessa essa interface e, ao selecionar um Stratagem, o servidor simula a sequência de teclas no PC utilizando `pyautogui`.
+The Flask server runs on the PC and serves a web interface on the local network. The device (phone or tablet) opens that interface and, when you select a Stratagem, the server simulates the key sequence on the PC using `pyautogui`.
 
-## 🚀 Instalação rápida
+## 🚀 Quick install
 
-1) Faça o download da ultima versão na guia de [lançamentos](https://github.com/vanderson-azevedo/HD2-Macro-Pad/releases) aqui do GitHub...
+1) Download the latest version from the [releases](https://github.com/vanderson-azevedo/HD2-Macro-Pad/releases) tab here on GitHub.
 
-2) Execute o aplicativo no seu computador, ele abrirá uma janela informando o **ENDEREÇO DE CONEXÃO**, para você digitar no navegador do dispositivo (Celular ou Tablet).
+2) Run the application on your computer. It opens a window showing the **CONNECTION ADDRESS** to type into the browser of your device (phone or tablet).
 
-3) Depois, abra no dispositivo (Celular ou Tablet) o endereço informado pelo servidor, por exemplo:
+3) Then, on the device (phone or tablet), open the address shown by the server, for example:
 
-![ ](https://i.ibb.co/nMNfQvb8/12-ABA73-B-BF62-415-F-BD87-CF3-C71-A65-FC2.png)
+![ ](https://i.ibb.co/nMNfQvb8/12-ABA73-B-BF62-415-F-BD87-CF3-C71-A65-FC2.png)
 
 > [!IMPORTANT]
-> O dispositivo (Celular ou Tablet) e o SERVIDOR (PC) precisam estar conectados à mesma rede local.
+> The device (phone or tablet) and the SERVER (PC) must be connected to the same local network.
 
-## 📖 Documentação
+The application language follows your Windows language (Portuguese, Spanish, French, otherwise English) and can be changed with the ⚙ button in the server window.
 
-- [Instalação](docs/installation.md)
-- [Como usar](docs/usage.md)
-- [Interface](docs/interface.md)
-- [Stratagems disponíveis](docs/stratagems.md)
-- [API](docs/api.md)
-- [Detalhes técnicos](docs/technical.md)
-- [Solução de problemas](docs/troubleshooting.md)
+## 📖 Documentation
 
-## ⚖️ Licença e termos
+- [Installation](docs/en/installation.md)
+- [How to use](docs/en/usage.md)
+- [Interface](docs/en/interface.md)
+- [Available Stratagems](docs/en/stratagems.md)
+- [API](docs/en/api.md)
+- [Technical details](docs/en/technical.md)
+- [Troubleshooting](docs/en/troubleshooting.md)
 
-- [EULA](EULA.md)
-- [Aviso Legal](DISCLAIMER.md)
-- [Avisos de terceiros](THIRD-PARTY-NOTICES.md)
-- [Licença do código](LICENSE)
+## ⚖️ License and terms
 
-## ⚠️ Aviso
+- [EULA](EULA.en.md)
+- [Disclaimer](DISCLAIMER.en.md)
+- [Third-party notices](THIRD-PARTY-NOTICES.en.md)
+- [Code license](LICENSE)
 
-Este é um projeto **fan-made e não oficial**, sem afiliação, endosso ou aprovação da Arrowhead Game Studios ou Sony Interactive Entertainment.
+## ⚠️ Notice
 
-Veja o [Aviso Legal](DISCLAIMER.md) e os [Avisos de terceiros](THIRD-PARTY-NOTICES.md) para mais informações.
+This is a **fan-made, unofficial** project, with no affiliation, endorsement or approval from Arrowhead Game Studios or Sony Interactive Entertainment.
+
+See the [Disclaimer](DISCLAIMER.en.md) and the [Third-party notices](THIRD-PARTY-NOTICES.en.md) for more information.
 
 ---
 
-> Desenvolvido com 💖 por **Vanderson Azevedo** pela Super Terra!
+> Made with 💖 by **Vanderson Azevedo** for Super Earth!
