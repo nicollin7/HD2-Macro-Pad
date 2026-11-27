@@ -49,9 +49,11 @@ Réduisez les autres fenêtres ou jouez en plein écran pour limiter le risque q
 
 ## Clavier AZERTY
 
-Les séquences sont envoyées avec les touches W/A/S/D. Sur un clavier AZERTY, le jeu utilise souvent ZQSD pour les directions des Stratagèmes, et les commandes peuvent alors ne pas correspondre.
+Sur un clavier AZERTY, le jeu utilise ZQSD pour les directions des Stratagèmes au lieu de WASD.
 
-Deux solutions possibles :
+L'outil détecte automatiquement un clavier AZERTY français ou belge au démarrage. Vous pouvez aussi choisir manuellement avec le bouton ⚙ de la fenêtre du serveur :
 
-1. Dans les options du jeu, vérifiez les touches associées aux directions des Stratagèmes (haut, gauche, bas, droite).
-2. Basculez temporairement Windows en disposition QWERTY (Win + Espace) pendant que vous jouez.
+- **QWERTY (WASD)** : envoie W/A/S/D
+- **AZERTY (ZQSD)** : envoie Z/Q/S/D
+
+Si les Stratagèmes ne se déclenchent toujours pas correctement, vérifiez dans les options du jeu les touches associées aux directions des Stratagèmes (haut, gauche, bas, droite).

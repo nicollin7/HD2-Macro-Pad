@@ -60,6 +60,26 @@ _connected_ips = {}
 _server_loadout = [None] * 11
 _stratagem_key  = "ctrl"  # tecla configurável pelo usuário
 
+# Keyboard layout used to send the direction keys.
+# "qwerty" sends W/A/S/D, "azerty" sends Z/Q/S/D (French/Belgian keyboards).
+AZERTY_LANG_IDS = {0x040C, 0x080C, 0x140C, 0x180C}  # fr-FR, fr-BE, fr-LU, fr-MC
+LAYOUT_KEYMAP = {
+    "qwerty": {},
+    "azerty": {"w": "z", "a": "q"},
+}
+
+def detect_layout():
+    try:
+        import ctypes
+        lang_id = ctypes.windll.user32.GetKeyboardLayout(0) & 0xFFFF
+        if lang_id in AZERTY_LANG_IDS:
+            return "azerty"
+    except Exception:
+        pass
+    return "qwerty"
+
+_keyboard_layout = detect_layout()
+
 def _notify_log(msg):
     if _gui_log_cb:
         _gui_log_cb(msg)
@@ -199,7 +219,9 @@ def execute_stratagem(keys):
     time.sleep(0.1)
     pyautogui.keyDown(_stratagem_key)
     time.sleep(0.1)
+    keymap = LAYOUT_KEYMAP.get(_keyboard_layout, {})
     for key in keys[1:]:
+        key = keymap.get(key, key)
         pyautogui.keyDown(key)
         time.sleep(0.1)
         pyautogui.keyUp(key)
@@ -363,13 +385,33 @@ if __name__ == "__main__":
         )
         btn.pack(fill="x")
 
+    # --- Keyboard layout (QWERTY = WASD, AZERTY = ZQSD) ---
+    tk.Frame(popover, bg=YELLOW, height=1).pack(fill="x", pady=2)
+    layout_var = tk.StringVar(value=_keyboard_layout)
+
+    def on_layout_change():
+        global _keyboard_layout
+        _keyboard_layout = layout_var.get()
+        popover.place_forget()
+
+    for code, label in [("qwerty", "QWERTY (WASD)"), ("azerty", "AZERTY (ZQSD)")]:
+        tk.Radiobutton(
+            popover, text=label, variable=layout_var, value=code,
+            bg="#0d1117", fg="#c8c8a0", selectcolor="#0d1117",
+            activebackground="#0d1117", activeforeground=YELLOW,
+            font=(FONT, 9), indicatoron=False, relief="flat",
+            padx=10, pady=4, cursor="hand2", command=on_layout_change
+        ).pack(fill="x")
+
     def toggle_popover():
         if popover.winfo_ismapped():
             popover.place_forget()
         else:
             gear_x = gear_btn.winfo_rootx() - root.winfo_rootx()
             gear_y = gear_btn.winfo_rooty() - root.winfo_rooty() + gear_btn.winfo_height() + 4
-            popover.place(x=gear_x - 60, y=gear_y)
+            popover.update_idletasks()
+            pop_x = gear_x + gear_btn.winfo_width() - popover.winfo_reqwidth()
+            popover.place(x=max(pop_x, 4), y=gear_y)
             popover.lift()
 
     gear_btn = tk.Button(

@@ -46,3 +46,12 @@ Se houver erro `404`, confirme que:
 O `pyautogui` simula teclas globalmente no sistema.
 
 Minimize outras janelas ou utilize o jogo em tela cheia para reduzir a possibilidade de os comandos serem recebidos por outro aplicativo.
+
+## Teclados AZERTY (ZQSD)
+
+Em teclados AZERTY, o jogo usa ZQSD para as direções dos Stratagems em vez de WASD.
+
+A ferramenta detecta automaticamente um teclado AZERTY francês ou belga ao iniciar. Também é possível escolher manualmente pelo botão ⚙ da janela do servidor:
+
+- **QWERTY (WASD)**: envia W/A/S/D
+- **AZERTY (ZQSD)**: envia Z/Q/S/D

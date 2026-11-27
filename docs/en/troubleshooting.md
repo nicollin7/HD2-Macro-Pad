@@ -47,6 +47,13 @@ If there is a `404` error, check that:
 
 Minimize other windows or play in full screen to reduce the chance of the inputs being received by another application.
 
-## Non-QWERTY keyboards (AZERTY, etc.)
+## AZERTY keyboards (ZQSD)
 
-Sequences are sent with the W/A/S/D keys. If your keyboard layout or your in-game bindings use other keys for the Stratagem directions (for example ZQSD on AZERTY), the inputs may not match. Check the Stratagem direction bindings in the game options, or temporarily switch Windows to a QWERTY layout (Win + Space).
+On an AZERTY keyboard, the game uses ZQSD for the Stratagem directions instead of WASD.
+
+The tool automatically detects a French or Belgian AZERTY keyboard at startup. You can also choose manually with the ⚙ button in the server window:
+
+- **QWERTY (WASD)**: sends W/A/S/D
+- **AZERTY (ZQSD)**: sends Z/Q/S/D
+
+If Stratagems still do not fire correctly, check the Stratagem direction bindings (up, left, down, right) in the game options.

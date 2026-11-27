@@ -42,7 +42,7 @@ Le serveur Flask tourne sur le PC et met à disposition une interface web sur le
 La langue de l'application suit celle de Windows (portugais, espagnol, français, sinon anglais) et peut être changée avec le bouton ⚙ de la fenêtre du serveur.
 
 > [!NOTE]
-> Clavier AZERTY : les séquences sont envoyées avec les touches W/A/S/D. Si les Stratagèmes ne se déclenchent pas correctement, consultez la [résolution des problèmes](docs/fr/troubleshooting.md#clavier-azerty).
+> Clavier AZERTY : l'outil détecte automatiquement un clavier AZERTY et envoie alors Z/Q/S/D au lieu de W/A/S/D. Vous pouvez aussi choisir QWERTY ou AZERTY avec le bouton ⚙. Voir la [résolution des problèmes](docs/fr/troubleshooting.md#clavier-azerty).
 
 ## 📖 Documentation
 

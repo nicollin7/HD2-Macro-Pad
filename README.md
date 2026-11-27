@@ -41,6 +41,8 @@ The Flask server runs on the PC and serves a web interface on the local network.
 
 The application language follows your Windows language (Portuguese, Spanish, French, otherwise English) and can be changed with the ⚙ button in the server window.
 
+On AZERTY keyboards (ZQSD), the tool sends Z/Q/S/D instead of W/A/S/D. The layout is detected automatically and can also be chosen with the ⚙ button. See [Troubleshooting](docs/en/troubleshooting.md#azerty-keyboards-zqsd).
+
 ## 📖 Documentation
 
 - [Installation](docs/en/installation.md)
